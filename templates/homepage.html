@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>المتجر - تصميم عصري</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="/">متجر عصري</a>
+    <div class="ms-auto d-flex align-items-center gap-3">
+      <input id="search" class="form-control form-control-sm" style="width:220px" placeholder="ابحث عن منتج">
+      <a class="btn btn-outline-secondary position-relative" href="/cart">سلة <span id="cartCount" class="badge bg-danger position-absolute top-0 start-100 translate-middle">0</span></a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero container text-center my-5">
+  <h1 class="display-6 fw-bold">تسوق منتجات إلكترونية أنيقة</h1>
+  <p class="text-muted">اختيارات راقية، صور واضحة، وصف مختصر وتجربة شراء سلسة.</p>
+</header>
+
+<main class="container mb-5">
+  <div class="row mb-4">
+    <div class="col-12">
+      <h3 class="mb-3">الأحدث</h3>
+    </div>
+  </div>
+  <div class="row" id="products"></div>
+</main>
+
+<footer class="text-center py-4 text-muted">© المتجر العصري</footer>
+
+<script src="/static/js/home.js"></script>
+</body>
+</html>

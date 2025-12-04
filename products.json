@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "ساعة يد فاخرة",
+    "price": 899,
+    "image": "https://images.unsplash.com/photo-1524593065635-7f97c2a4de28?auto=format&fit=crop&w=1600&q=80",
+    "desc": "وصف مختصر وأنيق عن ساعة يد فاخرة - جودة ومواصفات احترافية."
+  },
+  {
+    "id": 2,
+    "name": "سماعات بلوتوث أنيقة",
+    "price": 1299,
+    "image": "https://images.unsplash.com/photo-1585386959984-a4155224a1ad?auto=format&fit=crop&w=1600&q=80",
+    "desc": "وصف مختصر وأنيق عن سماعات بلوتوث أنيقة - جودة ومواصفات احترافية."
+  },
+  {
+    "id": 3,
+    "name": "كيبورد ميكانيكي رفيع",
+    "price": 1499,
+    "image": "https://images.unsplash.com/photo-1587825140708-83675a5d9f6f?auto=format&fit=crop&w=1600&q=80",
+    "desc": "وصف مختصر وأنيق عن كيبورد ميكانيكي رفيع - جودة ومواصفات احترافية."
+  },
+  {
+    "id": 4,
+    "name": "هاتف ذكي متطور",
+    "price": 8999,
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1600&q=80",
+    "desc": "وصف مختصر وأنيق عن هاتف ذكي متطور - جودة ومواصفات احترافية."
+  },
+  {
+    "id": 5,
+    "name": "لاب توب محمول خفيف",
+    "price": 21999,
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1600&q=80",
+    "desc": "وصف مختصر وأنيق عن لاب توب محمول خفيف - جودة ومواصفات احترافية."
+  }
+]
